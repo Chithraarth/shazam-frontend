@@ -1,2 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /result
+Disallow: /history
+
+Sitemap: https://videofy.co.in/sitemap.xml
